@@ -1,8 +1,8 @@
 # Inhalt
-* <a href="#hinweis">Hinweis</a>
 * <a href="#beispiele">Beispiele</a>
  * <a href="#minimale-konfiguration">minimale Konfiguration</a>
  * <a href="#komplette-konfiguration">komplette Konfiguration</a>
+* <a href="#hinweis">Hinweis</a>
 
 Der Server Prozess wird mit einer Konfigurationsdatei im JSON Format konfiguriert.
 
